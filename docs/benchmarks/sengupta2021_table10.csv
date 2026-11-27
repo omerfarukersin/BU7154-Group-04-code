@@ -1,0 +1,22 @@
+variable_paper,europe,asia_pacific,australia,usa
+Length of Space Description,1,1,1,1
+Space Positive Sentiment,0,1,1,1
+Space Negative Sentiment,0,0,0,1
+Host Is Superhost (Yes),1,1,1,1
+Host has Profile Photo (Yes),1,0,1,0
+Host Membership,1,1,1,0
+Host Response (within an hour),0,2,1,1
+Host Response (within few hours),0,0,0,0
+Host Response (within a day),0,0,0,0
+Host Response (none),1,0,0,0
+Total Listings,1,1,0,1
+Exact Location (Yes),0,0,0,1
+Social Neighbourhood,1,1,0,0
+Stars,0,0,1,1
+Price Difference,1,0,0,1
+Accommodation Capacity,0,1,0,0
+Facilities,0,1,1,0
+Instant Booking (Yes),1,0,1,0
+Cleanliness (Reviews),1,0,1,1
+Communication (Reviews),1,1,1,1
+Value for Money (Reviews),0,1,0,0

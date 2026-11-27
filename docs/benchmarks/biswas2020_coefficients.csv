@@ -1,0 +1,369 @@
+paper,table,page,cluster,cities,model,variable_paper,coef,se,stars
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,log(Length of Summary),0.001,0.0003,**
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,log(Length of Summary),0.001,0.0003,**
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,log(Length of Summary),0.0005,0.0002,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Readability,0.004,0.0002,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Readability,0.004,0.0002,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Readability,0.003,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Superlatives,0.004,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Superlatives,0.004,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Superlatives,0.004,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Superhost,0.409,0.0020,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Superhost,0.409,0.0180,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Superhost,0.343,0.0140,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Superhost,0.488,0.0130,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Host Identity Verified,0.159,0.0020,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Host Identity Verified,0.159,0.0050,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Host Identity Verified,0.053,0.0110,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Host Identity Verified,0.050,0.0120,**
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Host has a Profile Pic,0.250,0.0570,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Host has a Profile Pic,0.271,0.0490,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Host has a Profile Pic,0.281,0.0107,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Host has a Profile Pic,0.277,0.1050,**
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Host Duration,0.003,0.0040,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Host Duration,0.003,0.0040,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Host Duration,0.006,0.0026,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Host Duration,0.006,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Location Exact,0.236,0.0220,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Location Exact,0.236,0.0170,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Location Exact,0.168,0.0180,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Location Exact,0.208,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Bed Type,-0.333,0.0070,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Bed Type,-0.310,0.0059,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Bed Type,-0.351,0.0057,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,log(Bedrooms),-0.536,0.0120,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,log(Bedrooms),-0.530,0.0118,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,log(Bedrooms),-0.598,0.0094,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,log(Bedrooms),-0.655,0.0013,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Room Type,-0.118,0.0020,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Room Type,-0.118,0.0019,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Room Type,-0.236,0.0140,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Amenities,0.017,0.0018,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Amenities,0.016,0.0022,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Amenities,0.015,0.0045,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Amenities,0.014,0.0004,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,log(Price per Night),-0.202,0.0020,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,log(Price per Night),-0.202,0.0065,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,log(Price per Night),-0.133,0.0070,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,log(Price per Night),-0.180,0.0060,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Review Scores Rating,0.010,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Review Scores Rating,0.010,0.0005,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Review Scores Rating,0.024,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Positive Sentiments,0.005,0.0002,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Positive Sentiments,0.005,0.0010,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Positive Sentiments,0.010,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Negative Sentiments,-0.008,0.0015,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Negative Sentiments,-0.007,0.0010,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Negative Sentiments,-0.012,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Certainty,0.020,0.0003,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Certainty,0.020,0.0030,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Certainty,0.055,0.0030,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Insights,0.044,0.0010,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Insights,0.044,0.0009,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Insights,0.087,0.0007,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Instant Bookable,0.175,0.0020,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Instant Bookable,0.175,0.0014,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Instant Bookable,0.142,0.0050,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Instant Bookable,0.144,0.0304,**
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Cancellation Policy,-0.375,0.0050,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Cancellation Policy,-0.362,0.0041,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Cancellation Policy,-0.289,0.0020,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Guest Phone Verification,0.166,0.0040,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Guest Phone Verification,0.149,0.0360,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Guest Phone Verification,0.154,0.0340,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Availability 90,0.004,0.0002,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Availability 90,0.004,0.0002,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Availability 90,0.003,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Availability 90,0.005,0.0001,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,Constant,0.219,0.0620,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,Constant,0.201,0.0520,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,Constant,0.171,0.0140,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,Constant,0.208,0.0110,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,N,49822,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Quasi-Poisson,N,49822,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,N,49822,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,N,49822,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,LL,-1253579.000,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,LL,-216539.500,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,LL,-216655.835,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,theta,0.810,0.005,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,theta,0.807,0.005,***
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",Poisson,AIC,2507205.000,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB All,AIC,433127.000,,
+Biswas et al. (2020),4,10,1,"Austin, Brussels, Mallorca, San Diego",NB Top10,AIC,433336.000,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,log(Length of Summary),0.001,0.0030,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,log(Length of Summary),0.001,0.0030,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,log(Length of Summary),0.002,0.0022,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Readability,0.006,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Readability,0.006,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Readability,0.005,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Superlatives,0.002,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Superlatives,0.002,0.001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Superlatives,0.001,0.0004,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Superhost,0.441,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Superhost,0.440,0.0140,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Superhost,0.377,0.0120,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Superhost,0.424,0.0110,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Host Identity Verified,0.181,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Host Identity Verified,0.181,0.0120,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Host Identity Verified,0.141,0.0090,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Host Identity Verified,0.146,0.0090,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Host has a Profile Pic,0.250,0.0570,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Host has a Profile Pic,0.271,0.0490,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Host has a Profile Pic,0.156,0.0360,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Host has a Profile Pic,0.310,0.0080,**
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Host Duration,0.001,0.0002,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Host Duration,0.001,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Host Duration,0.008,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Host Duration,0.0006,0.0007,**
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Location Exact,0.106,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Location Exact,0.106,0.0150,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Location Exact,0.075,0.0110,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Location Exact,0.077,0.0107,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Bed Type,-0.278,0.0060,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Bed Type,-0.278,0.0540,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Bed Type,-0.329,0.0450,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,log(Bedrooms),-0.321,0.0040,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,log(Bedrooms),-0.297,0.0170,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,log(Bedrooms),-0.306,0.0150,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,log(Bedrooms),-0.350,0.0008,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Room Type,-0.213,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Room Type,-0.213,0.0016,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Room Type,-0.143,0.0080,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Amenities,0.024,0.0085,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Amenities,0.024,0.0085,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Amenities,0.023,0.0040,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Amenities,0.026,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,log(Price per Night),-0.084,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,log(Price per Night),-0.078,0.0110,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,log(Price per Night),-0.064,0.0080,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Review Scores Rating,0.013,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Review Scores Rating,0.013,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Review Scores Rating,0.009,0.0005,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Review Scores Rating,0.023,0.0004,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Positive Sentiments,0.005,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Positive Sentiments,0.008,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Positive Sentiments,0.015,0.0008,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Positive Sentiments,0.057,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Negative Sentiments,-0.012,0.0008,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Negative Sentiments,-0.017,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Negative Sentiments,-0.030,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Certainty,0.020,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Certainty,0.020,0.0020,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Certainty,0.062,0.0004,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Insights,0.031,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Insights,0.031,0.0070,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Insights,0.073,0.0050,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Instant Bookable,0.183,0.0010,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Instant Bookable,0.183,0.0120,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Instant Bookable,0.168,0.0090,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Instant Bookable,0.161,0.0870,**
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Cancellation Policy,-0.180,0.0130,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Cancellation Policy,-0.189,0.1120,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Cancellation Policy,-0.158,0.0830,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Guest Phone Verification,0.125,0.0050,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Guest Phone Verification,0.115,0.0450,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Guest Phone Verification,0.175,0.0410,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Availability 90,0.002,0.0002,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Availability 90,0.002,0.0002,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Availability 90,0.003,0.0001,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,Constant,1.299,0.0270,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,Constant,1.200,0.1230,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,Constant,0.812,0.1120,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,Constant,0.736,0.0480,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,N,68380,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Quasi-Poisson,N,68380,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,N,68380,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,N,68380,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,LL,-1643711.000,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,LL,-299145.800,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,LL,-299197.950,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,theta,0.820,0.004,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,theta,0.819,0.004,***
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",Poisson,AIC,3287469.000,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB All,AIC,598339.600,,
+Biswas et al. (2020),5,10,2,"Melbourne, Toronto, Montreal",NB Top10,AIC,598419.900,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,log(Length of Summary),0.001,0.0002,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,log(Length of Summary),0.001,0.0002,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,log(Length of Summary),0.001,0.0003,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Readability,0.004,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Readability,0.004,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Readability,0.005,0.0018,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Superlatives,0.001,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Superlatives,0.001,0.001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Superlatives,0.001,0.0004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Superhost,0.312,0.0020,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Superhost,0.312,0.0140,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Superhost,0.319,0.0120,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Superhost,0.324,0.0110,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Host Identity Verified,0.156,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Host Identity Verified,0.156,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Host Identity Verified,0.111,0.0090,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Host Identity Verified,0.164,0.0090,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Host has a Profile Pic,0.660,0.0150,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Host has a Profile Pic,0.660,0.0145,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Host has a Profile Pic,0.467,0.079,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Host Duration,0.001,0.0002,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Host Duration,0.001,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Host Duration,0.0005,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Host Duration,0.0005,0.0007,*
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Location Exact,0.114,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Location Exact,0.115,0.0013,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Location Exact,0.099,0.0110,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Location Exact,0.100,0.0107,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Bed Type,-0.181,0.0060,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Bed Type,-0.181,0.0056,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Bed Type,-0.226,0.0053,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,log(Bedrooms),-0.507,0.0020,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,log(Bedrooms),-0.507,0.0150,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,log(Bedrooms),-0.566,0.0130,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,log(Bedrooms),-0.610,0.0008,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Room Type,-0.211,0.0030,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Room Type,-0.211,0.0045,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Room Type,-0.188,0.0100,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Amenities,0.020,0.0004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Amenities,0.020,0.0004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Amenities,0.022,0.0004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Amenities,0.026,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,log(Price per Night),-0.126,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,log(Price per Night),-0.126,0.0008,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,log(Price per Night),-0.117,0.0006,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Review Scores Rating,0.014,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Review Scores Rating,0.014,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Review Scores Rating,0.017,0.0050,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Review Scores Rating,0.022,0.0004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Positive Sentiments,0.003,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Positive Sentiments,0.003,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Positive Sentiments,0.001,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Negative Sentiments,-0.008,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Negative Sentiments,-0.010,0.0002,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Negative Sentiments,-0.003,0.0014,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Negative Sentiments,-0.004,0.0020,**
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Certainty,0.018,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Certainty,0.018,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Certainty,0.032,0.0008,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Insights,0.002,0.0004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Insights,0.002,0.0003,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Insights,0.004,0.0003,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Instant Bookable,0.171,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Instant Bookable,0.171,0.0010,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Instant Bookable,0.170,0.0090,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Instant Bookable,0.161,0.0870,**
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Cancellation Policy,-0.115,0.0070,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Cancellation Policy,-0.115,0.0660,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Cancellation Policy,-0.109,0.0510,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Guest Phone Verification,0.482,0.0030,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Guest Phone Verification,0.482,0.0033,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Guest Phone Verification,0.486,0.0032,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Availability 90,0.004,0.0002,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Availability 90,0.004,0.0002,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Availability 90,0.005,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Availability 90,0.003,0.0001,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,Constant,2.100,0.0180,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,Constant,2.100,0.0170,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,Constant,2.180,0.0110,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,Constant,2.180,0.0480,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,N,78462,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Quasi-Poisson,N,78462,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,N,78462,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,N,78462,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,LL,-2675474.000,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,LL,-361732.000,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,LL,-299197.950,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,theta,0.682,0.003,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,theta,0.819,0.004,***
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",Poisson,AIC,5350990.000,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB All,AIC,723506.000,,
+Biswas et al. (2020),6,11,3,"Los Angeles, Sydney",NB Top10,AIC,598419.900,,
+Biswas et al. (2020),7,11,4,London,Poisson,log(Length of Summary),0.002,0.0003,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,log(Length of Summary),0.002,0.0001,***
+Biswas et al. (2020),7,11,4,London,NB All,log(Length of Summary),0.002,0.0001,***
+Biswas et al. (2020),7,11,4,London,Poisson,Readability,0.004,0.0002,
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Readability,0.004,0.0002,
+Biswas et al. (2020),7,11,4,London,NB All,Readability,0.003,0.0030,
+Biswas et al. (2020),7,11,4,London,Poisson,Superlatives,0.001,0.0001,*
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Superlatives,0.001,0.0004,*
+Biswas et al. (2020),7,11,4,London,NB All,Superlatives,0.001,0.0003,*
+Biswas et al. (2020),7,11,4,London,Poisson,Superhost,0.354,0.0020,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Superhost,0.354,0.0150,***
+Biswas et al. (2020),7,11,4,London,NB All,Superhost,0.391,0.0110,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Superhost,0.415,0.0001,***
+Biswas et al. (2020),7,11,4,London,Poisson,Host Identity Verified,0.177,0.0010,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Host Identity Verified,0.177,0.0120,***
+Biswas et al. (2020),7,11,4,London,NB All,Host Identity Verified,0.075,0.0080,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Host Identity Verified,0.079,0.0080,**
+Biswas et al. (2020),7,11,4,London,Poisson,Host has a Profile Pic,0.132,0.0120,**
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Host has a Profile Pic,0.132,0.0140,**
+Biswas et al. (2020),7,11,4,London,NB All,Host has a Profile Pic,0.131,0.0100,**
+Biswas et al. (2020),7,11,4,London,Poisson,Host Duration,0.002,0.0001,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Host Duration,0.002,0.0001,***
+Biswas et al. (2020),7,11,4,London,NB All,Host Duration,0.006,0.0001,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Host Duration,0.006,0.0001,**
+Biswas et al. (2020),7,11,4,London,Poisson,Location Exact,0.097,0.0020,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Location Exact,0.097,0.0120,***
+Biswas et al. (2020),7,11,4,London,NB All,Location Exact,0.038,0.0080,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Location Exact,0.041,0.0080,**
+Biswas et al. (2020),7,11,4,London,Poisson,Bed Type,-0.239,0.0060,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Bed Type,-0.238,0.0510,***
+Biswas et al. (2020),7,11,4,London,NB All,Bed Type,-0.193,0.0430,***
+Biswas et al. (2020),7,11,4,London,Poisson,log(Bedrooms),-0.371,0.0130,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,log(Bedrooms),-0.371,0.0190,***
+Biswas et al. (2020),7,11,4,London,NB All,log(Bedrooms),-0.395,0.0120,***
+Biswas et al. (2020),7,11,4,London,NB Top10,log(Bedrooms),-0.404,0.0020,***
+Biswas et al. (2020),7,11,4,London,Poisson,Room Type,-0.013,0.0010,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Room Type,-0.013,0.0011,***
+Biswas et al. (2020),7,11,4,London,NB All,Room Type,-0.008,0.0050,***
+Biswas et al. (2020),7,11,4,London,Poisson,Amenities,0.021,0.0001,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Amenities,0.021,0.0001,***
+Biswas et al. (2020),7,11,4,London,NB All,Amenities,0.018,0.0004,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Amenities,0.020,0.0004,***
+Biswas et al. (2020),7,11,4,London,Poisson,log(Price per Night),-0.255,0.0090,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,log(Price per Night),-0.265,0.0085,***
+Biswas et al. (2020),7,11,4,London,NB All,log(Price per Night),-0.227,0.0060,***
+Biswas et al. (2020),7,11,4,London,NB Top10,log(Price per Night),-0.278,0.0060,***
+Biswas et al. (2020),7,11,4,London,Poisson,Review Scores Rating,0.006,0.0001,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Review Scores Rating,0.006,0.0010,***
+Biswas et al. (2020),7,11,4,London,NB All,Review Scores Rating,0.009,0.0004,***
+Biswas et al. (2020),7,11,4,London,Poisson,Positive Sentiments,0.006,0.0002,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Positive Sentiments,0.006,0.0010,***
+Biswas et al. (2020),7,11,4,London,NB All,Positive Sentiments,0.011,0.0010,***
+Biswas et al. (2020),7,11,4,London,Poisson,Negative Sentiments,-0.004,0.0040,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Negative Sentiments,-0.003,0.0010,***
+Biswas et al. (2020),7,11,4,London,NB All,Negative Sentiments,-0.012,0.0010,***
+Biswas et al. (2020),7,11,4,London,Poisson,Certainty,0.007,0.0004,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Certainty,0.007,0.0030,***
+Biswas et al. (2020),7,11,4,London,NB All,Certainty,0.010,0.0020,***
+Biswas et al. (2020),7,11,4,London,Poisson,Insights,0.019,0.0010,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Insights,0.019,0.0080,***
+Biswas et al. (2020),7,11,4,London,NB All,Insights,0.021,0.0050,***
+Biswas et al. (2020),7,11,4,London,Poisson,Instant Bookable,0.154,0.0020,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Instant Bookable,0.154,0.0014,***
+Biswas et al. (2020),7,11,4,London,NB All,Instant Bookable,0.162,0.0080,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Instant Bookable,0.173,0.0011,***
+Biswas et al. (2020),7,11,4,London,Poisson,Cancellation Policy,-0.204,0.0020,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Cancellation Policy,-0.204,0.0110,***
+Biswas et al. (2020),7,11,4,London,NB All,Cancellation Policy,-0.082,0.0070,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Cancellation Policy,-0.158,0.0065,***
+Biswas et al. (2020),7,11,4,London,Poisson,Guest Phone Verification,0.526,0.0040,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Guest Phone Verification,0.526,0.0031,***
+Biswas et al. (2020),7,11,4,London,NB All,Guest Phone Verification,0.388,0.0030,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Guest Phone Verification,0.406,0.0030,***
+Biswas et al. (2020),7,11,4,London,Poisson,Availability 90,0.001,0.0002,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Availability 90,0.001,0.0002,***
+Biswas et al. (2020),7,11,4,London,NB All,Availability 90,0.001,0.0001,***
+Biswas et al. (2020),7,11,4,London,Poisson,Constant,3.461,0.0160,***
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,Constant,3.461,0.0127,***
+Biswas et al. (2020),7,11,4,London,NB All,Constant,3.294,0.0240,***
+Biswas et al. (2020),7,11,4,London,NB Top10,Constant,2.744,0.030,***
+Biswas et al. (2020),7,11,4,London,Poisson,N,85068,,
+Biswas et al. (2020),7,11,4,London,Quasi-Poisson,N,85068,,
+Biswas et al. (2020),7,11,4,London,NB All,N,85068,,
+Biswas et al. (2020),7,11,4,London,NB Top10,N,85068,,
+Biswas et al. (2020),7,11,4,London,Poisson,LL,-1652053.000,,
+Biswas et al. (2020),7,11,4,London,NB All,LL,-346946.600,,
+Biswas et al. (2020),7,11,4,London,NB Top10,LL,-348328.900,,
+Biswas et al. (2020),7,11,4,London,NB All,theta,0.861,0.0038,***
+Biswas et al. (2020),7,11,4,London,NB Top10,theta,0.839,0.004,***
+Biswas et al. (2020),7,11,4,London,Poisson,AIC,3304153.000,,
+Biswas et al. (2020),7,11,4,London,NB All,AIC,693917.000,,
+Biswas et al. (2020),7,11,4,London,NB Top10,AIC,696705.800,,

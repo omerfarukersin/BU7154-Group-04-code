@@ -1,0 +1,521 @@
+paper,table,page,region,model,variable_paper,coef,se,stars
+Sengupta et al. (2021),5,545,Europe,Po,Length of Space Description,0.236,0.002,***
+Sengupta et al. (2021),5,545,Europe,QP,Length of Space Description,0.236,2.269,***
+Sengupta et al. (2021),5,545,Europe,NB,Length of Space Description,0.221,0.009,***
+Sengupta et al. (2021),5,545,Europe,H-P,Length of Space Description,0.235,0.002,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Length of Space Description,0.236,0.117,***
+Sengupta et al. (2021),5,545,Europe,Po,Space Positive Sentiment,-0.082,0.002,**
+Sengupta et al. (2021),5,545,Europe,QP,Space Positive Sentiment,-0.082,2.227,**
+Sengupta et al. (2021),5,545,Europe,NB,Space Positive Sentiment,-0.030,0.009,*
+Sengupta et al. (2021),5,545,Europe,H-P,Space Positive Sentiment,-0.086,0.002,**
+Sengupta et al. (2021),5,545,Europe,H-NB,Space Positive Sentiment,-0.035,0.010,*
+Sengupta et al. (2021),5,545,Europe,Po,Space Negative Sentiment,0.022,0.001,**
+Sengupta et al. (2021),5,545,Europe,QP,Space Negative Sentiment,0.022,1.776,**
+Sengupta et al. (2021),5,545,Europe,NB,Space Negative Sentiment,0.018,0.009,*
+Sengupta et al. (2021),5,545,Europe,H-P,Space Negative Sentiment,0.022,0.002,**
+Sengupta et al. (2021),5,545,Europe,H-NB,Space Negative Sentiment,0.014,0.010,*
+Sengupta et al. (2021),5,545,Europe,Po,Host Is Superhost (Yes),0.768,0.004,***
+Sengupta et al. (2021),5,545,Europe,QP,Host Is Superhost (Yes),0.768,4.112,***
+Sengupta et al. (2021),5,545,Europe,NB,Host Is Superhost (Yes),0.774,0.025,***
+Sengupta et al. (2021),5,545,Europe,H-P,Host Is Superhost (Yes),0.792,0.003,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host Is Superhost (Yes),0.869,0.029,***
+Sengupta et al. (2021),5,545,Europe,Po,Host has Profile Photo (Yes),12.127,0.109,***
+Sengupta et al. (2021),5,545,Europe,QP,Host has Profile Photo (Yes),12.127,106.228,***
+Sengupta et al. (2021),5,545,Europe,NB,Host has Profile Photo (Yes),2.169,0.274,**
+Sengupta et al. (2021),5,545,Europe,H-P,Host has Profile Photo (Yes),12.373,0.091,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host has Profile Photo (Yes),1.557,0.168,**
+Sengupta et al. (2021),5,545,Europe,Po,Host Membership,0.741,0.005,***
+Sengupta et al. (2021),5,545,Europe,QP,Host Membership,0.741,5.632,***
+Sengupta et al. (2021),5,545,Europe,NB,Host Membership,0.417,0.017,**
+Sengupta et al. (2021),5,545,Europe,H-P,Host Membership,0.759,0.005,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host Membership,0.450,0.026,**
+Sengupta et al. (2021),5,545,Europe,Po,Host Response (within an hour),0.090,0.011,***
+Sengupta et al. (2021),5,545,Europe,QP,Host Response (within an hour),0.090,11.775,***
+Sengupta et al. (2021),5,545,Europe,NB,Host Response (within an hour),0.130,0.062,**
+Sengupta et al. (2021),5,545,Europe,H-P,Host Response (within an hour),0.101,0.010,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host Response (within an hour),0.174,0.076,**
+Sengupta et al. (2021),5,545,Europe,Po,Host Response (within few hours),-0.163,0.011,***
+Sengupta et al. (2021),5,545,Europe,QP,Host Response (within few hours),-0.163,12.362,***
+Sengupta et al. (2021),5,545,Europe,NB,Host Response (within few hours),-0.091,0.065,**
+Sengupta et al. (2021),5,545,Europe,H-P,Host Response (within few hours),-0.154,0.011,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host Response (within few hours),-0.067,0.080,
+Sengupta et al. (2021),5,545,Europe,Po,Host Response (within a day),-0.268,0.011,***
+Sengupta et al. (2021),5,545,Europe,QP,Host Response (within a day),-0.268,12.720,***
+Sengupta et al. (2021),5,545,Europe,NB,Host Response (within a day),-0.180,0.066,**
+Sengupta et al. (2021),5,545,Europe,H-P,Host Response (within a day),-0.253,0.011,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host Response (within a day),-0.187,0.086,
+Sengupta et al. (2021),5,545,Europe,Po,Host Response (none),-0.842,0.011,***
+Sengupta et al. (2021),5,545,Europe,QP,Host Response (none),-0.842,11.444,***
+Sengupta et al. (2021),5,545,Europe,NB,Host Response (none),-0.846,0.058,***
+Sengupta et al. (2021),5,545,Europe,H-P,Host Response (none),-0.830,0.010,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Host Response (none),-0.906,0.071,***
+Sengupta et al. (2021),5,545,Europe,Po,Total Listings,-0.372,0.012,***
+Sengupta et al. (2021),5,545,Europe,QP,Total Listings,-0.372,0.012,***
+Sengupta et al. (2021),5,545,Europe,NB,Total Listings,-0.321,0.030,***
+Sengupta et al. (2021),5,545,Europe,H-P,Total Listings,-0.409,0.011,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Total Listings,-0.375,0.036,***
+Sengupta et al. (2021),5,545,Europe,Po,Exact Location (Yes),0.112,0.012,***
+Sengupta et al. (2021),5,545,Europe,QP,Exact Location (Yes),0.112,0.012,***
+Sengupta et al. (2021),5,545,Europe,NB,Exact Location (Yes),0.063,0.069,*
+Sengupta et al. (2021),5,545,Europe,H-P,Exact Location (Yes),0.109,0.012,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Exact Location (Yes),0.055,0.082,*
+Sengupta et al. (2021),5,545,Europe,Po,Social Neighbourhood,0.113,0.011,**
+Sengupta et al. (2021),5,545,Europe,QP,Social Neighbourhood,0.113,0.011,**
+Sengupta et al. (2021),5,545,Europe,NB,Social Neighbourhood,0.024,0.009,**
+Sengupta et al. (2021),5,545,Europe,H-P,Social Neighbourhood,0.012,0.002,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Social Neighbourhood,0.026,0.010,**
+Sengupta et al. (2021),5,545,Europe,Po,Stars,0.983,0.007,***
+Sengupta et al. (2021),5,545,Europe,QP,Stars,0.983,0.007,***
+Sengupta et al. (2021),5,545,Europe,NB,Stars,0.450,0.070,***
+Sengupta et al. (2021),5,545,Europe,H-P,Stars,1.058,0.014,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Stars,1.003,0.114,*
+Sengupta et al. (2021),5,545,Europe,Po,Price Difference,0.432,0.013,***
+Sengupta et al. (2021),5,545,Europe,QP,Price Difference,0.432,7.412,***
+Sengupta et al. (2021),5,545,Europe,NB,Price Difference,0.122,0.013,***
+Sengupta et al. (2021),5,545,Europe,H-P,Price Difference,0.429,0.003,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Price Difference,0.123,0.012,***
+Sengupta et al. (2021),5,545,Europe,Po,Accommodation Capacity,-0.029,0.001,*
+Sengupta et al. (2021),5,545,Europe,QP,Accommodation Capacity,-0.029,2.113,*
+Sengupta et al. (2021),5,545,Europe,NB,Accommodation Capacity,-0.072,0.009,*
+Sengupta et al. (2021),5,545,Europe,H-P,Accommodation Capacity,-0.033,0.002,*
+Sengupta et al. (2021),5,545,Europe,H-NB,Accommodation Capacity,-0.087,0.009,*
+Sengupta et al. (2021),5,545,Europe,Po,Facilities,0.069,0.017,***
+Sengupta et al. (2021),5,545,Europe,QP,Facilities,0.069,1.913,***
+Sengupta et al. (2021),5,545,Europe,NB,Facilities,0.067,0.009,***
+Sengupta et al. (2021),5,545,Europe,H-P,Facilities,0.077,0.002,*
+Sengupta et al. (2021),5,545,Europe,H-NB,Facilities,0.095,0.011,*
+Sengupta et al. (2021),5,545,Europe,Po,Instant Booking (Yes),0.257,0.003,***
+Sengupta et al. (2021),5,545,Europe,QP,Instant Booking (Yes),0.257,3.970,***
+Sengupta et al. (2021),5,545,Europe,NB,Instant Booking (Yes),0.270,0.020,***
+Sengupta et al. (2021),5,545,Europe,H-P,Instant Booking (Yes),0.246,0.003,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Instant Booking (Yes),0.262,0.025,***
+Sengupta et al. (2021),5,545,Europe,Po,Cleanliness (Reviews),0.428,0.002,***
+Sengupta et al. (2021),5,545,Europe,QP,Cleanliness (Reviews),0.428,10.775,***
+Sengupta et al. (2021),5,545,Europe,NB,Cleanliness (Reviews),0.468,0.044,***
+Sengupta et al. (2021),5,545,Europe,H-P,Cleanliness (Reviews),0.389,0.009,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Cleanliness (Reviews),0.579,0.064,***
+Sengupta et al. (2021),5,545,Europe,Po,Communication (Reviews),1.428,0.001,***
+Sengupta et al. (2021),5,545,Europe,QP,Communication (Reviews),1.428,14.062,***
+Sengupta et al. (2021),5,545,Europe,NB,Communication (Reviews),1.436,0.053,***
+Sengupta et al. (2021),5,545,Europe,H-P,Communication (Reviews),0.920,0.012,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Communication (Reviews),1.470,0.078,***
+Sengupta et al. (2021),5,545,Europe,Po,Value for Money (Reviews),0.063,0.004,***
+Sengupta et al. (2021),5,545,Europe,QP,Value for Money (Reviews),0.063,10.486,***
+Sengupta et al. (2021),5,545,Europe,NB,Value for Money (Reviews),0.032,0.044,*
+Sengupta et al. (2021),5,545,Europe,H-P,Value for Money (Reviews),0.047,0.009,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Value for Money (Reviews),0.046,0.071,*
+Sengupta et al. (2021),5,545,Europe,Po,Intercept,-9.151,0.110,***
+Sengupta et al. (2021),5,545,Europe,QP,Intercept,-9.151,17.110,***
+Sengupta et al. (2021),5,545,Europe,NB,Intercept,-7.414,0.279,***
+Sengupta et al. (2021),5,545,Europe,H-P,Intercept,-9.160,0.091,***
+Sengupta et al. (2021),5,545,Europe,H-NB,Intercept,-7.252,0.178,***
+Sengupta et al. (2021),5,545,Europe,Po,N,66605,,
+Sengupta et al. (2021),5,545,Europe,QP,N,66605,,
+Sengupta et al. (2021),5,545,Europe,NB,N,66605,,
+Sengupta et al. (2021),5,545,Europe,H-P,N,66605,,
+Sengupta et al. (2021),5,545,Europe,H-NB,N,66605,,
+Sengupta et al. (2021),5,545,Europe,Po,LL,-298955.297,,
+Sengupta et al. (2021),5,545,Europe,QP,LL,,,
+Sengupta et al. (2021),5,545,Europe,NB,LL,-67589.257,,
+Sengupta et al. (2021),5,545,Europe,H-P,LL,-294317.900,,
+Sengupta et al. (2021),5,545,Europe,H-NB,LL,-65610.620,,
+Sengupta et al. (2021),5,545,Europe,Po,theta,,,
+Sengupta et al. (2021),5,545,Europe,QP,theta,,,
+Sengupta et al. (2021),5,545,Europe,NB,theta,0.9219,,
+Sengupta et al. (2021),5,545,Europe,H-P,theta,,,
+Sengupta et al. (2021),5,545,Europe,H-NB,theta,0.6037,,
+Sengupta et al. (2021),5,545,Europe,Po,AIC,597956.594,,
+Sengupta et al. (2021),5,545,Europe,QP,AIC,,,
+Sengupta et al. (2021),5,545,Europe,NB,AIC,135226.514,,
+Sengupta et al. (2021),5,545,Europe,H-P,AIC,588727.700,,
+Sengupta et al. (2021),5,545,Europe,H-NB,AIC,131315.200,,
+Sengupta et al. (2021),6,546,Australia,Po,Length of Space Description,0.125,0.003,***
+Sengupta et al. (2021),6,546,Australia,QP,Length of Space Description,0.125,0.034,***
+Sengupta et al. (2021),6,546,Australia,NB,Length of Space Description,0.146,0.015,***
+Sengupta et al. (2021),6,546,Australia,H-P,Length of Space Description,0.127,0.003,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Length of Space Description,0.182,0.019,***
+Sengupta et al. (2021),6,546,Australia,Po,Space Positive Sentiment,-0.030,0.002,***
+Sengupta et al. (2021),6,546,Australia,QP,Space Positive Sentiment,-0.030,0.029,***
+Sengupta et al. (2021),6,546,Australia,NB,Space Positive Sentiment,-0.022,0.013,**
+Sengupta et al. (2021),6,546,Australia,H-P,Space Positive Sentiment,-0.032,0.002,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Space Positive Sentiment,-0.024,0.019,*
+Sengupta et al. (2021),6,546,Australia,Po,Space Negative Sentiment,0.019,0.002,***
+Sengupta et al. (2021),6,546,Australia,QP,Space Negative Sentiment,0.019,0.025,***
+Sengupta et al. (2021),6,546,Australia,NB,Space Negative Sentiment,0.019,0.012,*
+Sengupta et al. (2021),6,546,Australia,H-P,Space Negative Sentiment,0.019,0.002,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Space Negative Sentiment,0.022,0.018,*
+Sengupta et al. (2021),6,546,Australia,Po,Host Is Superhost (Yes),0.596,0.004,***
+Sengupta et al. (2021),6,546,Australia,QP,Host Is Superhost (Yes),0.596,0.051,***
+Sengupta et al. (2021),6,546,Australia,NB,Host Is Superhost (Yes),0.567,0.028,***
+Sengupta et al. (2021),6,546,Australia,H-P,Host Is Superhost (Yes),0.632,0.004,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Host Is Superhost (Yes),0.699,0.036,***
+Sengupta et al. (2021),6,546,Australia,Po,Host has Profile Photo (Yes),8.208,0.107,***
+Sengupta et al. (2021),6,546,Australia,QP,Host has Profile Photo (Yes),8.208,1.396,***
+Sengupta et al. (2021),6,546,Australia,NB,Host has Profile Photo (Yes),6.069,0.267,**
+Sengupta et al. (2021),6,546,Australia,H-P,Host has Profile Photo (Yes),8.620,0.108,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Host has Profile Photo (Yes),6.286,0.363,***
+Sengupta et al. (2021),6,546,Australia,Po,Host Membership,0.264,0.002,***
+Sengupta et al. (2021),6,546,Australia,QP,Host Membership,0.264,0.030,***
+Sengupta et al. (2021),6,546,Australia,NB,Host Membership,0.250,0.012,*
+Sengupta et al. (2021),6,546,Australia,H-P,Host Membership,0.274,0.002,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Host Membership,0.304,0.021,***
+Sengupta et al. (2021),6,546,Australia,Po,Host Response (within an hour),0.067,0.011,***
+Sengupta et al. (2021),6,546,Australia,QP,Host Response (within an hour),0.067,0.150,***
+Sengupta et al. (2021),6,546,Australia,NB,Host Response (within an hour),0.184,0.069,***
+Sengupta et al. (2021),6,546,Australia,H-P,Host Response (within an hour),0.045,0.011,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Host Response (within an hour),0.220,0.091,***
+Sengupta et al. (2021),6,546,Australia,Po,Host Response (within few hours),-0.057,0.012,***
+Sengupta et al. (2021),6,546,Australia,QP,Host Response (within few hours),-0.057,0.158,***
+Sengupta et al. (2021),6,546,Australia,NB,Host Response (within few hours),-0.175,0.076,***
+Sengupta et al. (2021),6,546,Australia,H-P,Host Response (within few hours),-0.032,0.012,**
+Sengupta et al. (2021),6,546,Australia,H-NB,Host Response (within few hours),-0.208,0.100,**
+Sengupta et al. (2021),6,546,Australia,Po,Host Response (within a day),-0.215,0.013,***
+Sengupta et al. (2021),6,546,Australia,QP,Host Response (within a day),-0.215,0.168,***
+Sengupta et al. (2021),6,546,Australia,NB,Host Response (within a day),-0.284,0.079,***
+Sengupta et al. (2021),6,546,Australia,H-P,Host Response (within a day),-0.192,0.013,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Host Response (within a day),-0.282,0.104,**
+Sengupta et al. (2021),6,546,Australia,Po,Host Response (none),-0.453,0.011,***
+Sengupta et al. (2021),6,546,Australia,QP,Host Response (none),-0.453,0.149,***
+Sengupta et al. (2021),6,546,Australia,NB,Host Response (none),-0.510,0.067,***
+Sengupta et al. (2021),6,546,Australia,H-P,Host Response (none),-0.423,0.011,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Host Response (none),-0.632,0.089,**
+Sengupta et al. (2021),6,546,Australia,Po,Total Listings,-0.169,0.012,***
+Sengupta et al. (2021),6,546,Australia,QP,Total Listings,-0.169,0.053,***
+Sengupta et al. (2021),6,546,Australia,NB,Total Listings,-0.068,0.025,**
+Sengupta et al. (2021),6,546,Australia,H-P,Total Listings,-0.192,0.004,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Total Listings,-0.026,0.035,*
+Sengupta et al. (2021),6,546,Australia,Po,Exact Location (Yes),0.010,0.012,*
+Sengupta et al. (2021),6,546,Australia,QP,Exact Location (Yes),0.010,0.080,*
+Sengupta et al. (2021),6,546,Australia,NB,Exact Location (Yes),0.002,0.044,
+Sengupta et al. (2021),6,546,Australia,H-P,Exact Location (Yes),0.003,0.006,
+Sengupta et al. (2021),6,546,Australia,H-NB,Exact Location (Yes),0.005,0.058,
+Sengupta et al. (2021),6,546,Australia,Po,Social Neighbourhood,0.011,0.011,**
+Sengupta et al. (2021),6,546,Australia,QP,Social Neighbourhood,0.011,0.025,**
+Sengupta et al. (2021),6,546,Australia,NB,Social Neighbourhood,0.002,0.012,
+Sengupta et al. (2021),6,546,Australia,H-P,Social Neighbourhood,0.012,0.002,**
+Sengupta et al. (2021),6,546,Australia,H-NB,Social Neighbourhood,0.009,0.015,**
+Sengupta et al. (2021),6,546,Australia,Po,Stars,1.221,0.007,***
+Sengupta et al. (2021),6,546,Australia,QP,Stars,1.221,0.216,***
+Sengupta et al. (2021),6,546,Australia,NB,Stars,1.587,0.089,***
+Sengupta et al. (2021),6,546,Australia,H-P,Stars,0.821,0.015,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Stars,1.797,0.093,***
+Sengupta et al. (2021),6,546,Australia,Po,Price Difference,0.264,0.006,***
+Sengupta et al. (2021),6,546,Australia,QP,Price Difference,0.264,0.083,***
+Sengupta et al. (2021),6,546,Australia,NB,Price Difference,0.031,0.016,**
+Sengupta et al. (2021),6,546,Australia,H-P,Price Difference,0.265,0.006,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Price Difference,0.043,0.014,**
+Sengupta et al. (2021),6,546,Australia,Po,Accommodation Capacity,-0.004,0.002,*
+Sengupta et al. (2021),6,546,Australia,QP,Accommodation Capacity,-0.004,0.024,*
+Sengupta et al. (2021),6,546,Australia,NB,Accommodation Capacity,-0.001,0.012,
+Sengupta et al. (2021),6,546,Australia,H-P,Accommodation Capacity,-0.003,0.002,*
+Sengupta et al. (2021),6,546,Australia,H-NB,Accommodation Capacity,-0.005,0.016,*
+Sengupta et al. (2021),6,546,Australia,Po,Facilities,0.209,0.002,***
+Sengupta et al. (2021),6,546,Australia,QP,Facilities,0.209,0.028,***
+Sengupta et al. (2021),6,546,Australia,NB,Facilities,0.285,0.014,***
+Sengupta et al. (2021),6,546,Australia,H-P,Facilities,0.214,0.002,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Facilities,0.365,0.019,***
+Sengupta et al. (2021),6,546,Australia,Po,Instant Booking (Yes),0.126,0.004,***
+Sengupta et al. (2021),6,546,Australia,QP,Instant Booking (Yes),0.126,0.046,***
+Sengupta et al. (2021),6,546,Australia,NB,Instant Booking (Yes),0.162,0.023,***
+Sengupta et al. (2021),6,546,Australia,H-P,Instant Booking (Yes),0.121,0.004,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Instant Booking (Yes),0.154,0.030,***
+Sengupta et al. (2021),6,546,Australia,Po,Cleanliness (Reviews),0.359,0.011,***
+Sengupta et al. (2021),6,546,Australia,QP,Cleanliness (Reviews),0.359,0.148,***
+Sengupta et al. (2021),6,546,Australia,NB,Cleanliness (Reviews),0.244,0.068,***
+Sengupta et al. (2021),6,546,Australia,H-P,Cleanliness (Reviews),0.323,0.011,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Cleanliness (Reviews),0.407,0.103,***
+Sengupta et al. (2021),6,546,Australia,Po,Communication (Reviews),0.849,0.015,***
+Sengupta et al. (2021),6,546,Australia,QP,Communication (Reviews),0.849,0.203,***
+Sengupta et al. (2021),6,546,Australia,NB,Communication (Reviews),1.050,0.077,***
+Sengupta et al. (2021),6,546,Australia,H-P,Communication (Reviews),0.439,0.014,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Communication (Reviews),0.738,0.119,***
+Sengupta et al. (2021),6,546,Australia,Po,Value for Money (Reviews),0.347,0.013,***
+Sengupta et al. (2021),6,546,Australia,QP,Value for Money (Reviews),0.347,0.168,***
+Sengupta et al. (2021),6,546,Australia,NB,Value for Money (Reviews),0.319,0.076,***
+Sengupta et al. (2021),6,546,Australia,H-P,Value for Money (Reviews),0.315,0.012,
+Sengupta et al. (2021),6,546,Australia,H-NB,Value for Money (Reviews),0.307,0.127,
+Sengupta et al. (2021),6,546,Australia,Po,Intercept,-6.935,0.111,***
+Sengupta et al. (2021),6,546,Australia,QP,Intercept,-6.935,1.457,***
+Sengupta et al. (2021),6,546,Australia,NB,Intercept,-6.536,0.287,***
+Sengupta et al. (2021),6,546,Australia,H-P,Intercept,-6.965,0.113,***
+Sengupta et al. (2021),6,546,Australia,H-NB,Intercept,-6.847,0.388,*
+Sengupta et al. (2021),6,546,Australia,Po,N,68358,,
+Sengupta et al. (2021),6,546,Australia,QP,N,68358,,
+Sengupta et al. (2021),6,546,Australia,NB,N,68358,,
+Sengupta et al. (2021),6,546,Australia,H-P,N,68358,,
+Sengupta et al. (2021),6,546,Australia,H-NB,N,68358,,
+Sengupta et al. (2021),6,546,Australia,Po,LL,-349875.171,,
+Sengupta et al. (2021),6,546,Australia,QP,LL,,,
+Sengupta et al. (2021),6,546,Australia,NB,LL,-66246.141,,
+Sengupta et al. (2021),6,546,Australia,H-P,LL,-243651.200,,
+Sengupta et al. (2021),6,546,Australia,H-NB,LL,-44586.530,,
+Sengupta et al. (2021),6,546,Australia,Po,theta,,,
+Sengupta et al. (2021),6,546,Australia,QP,theta,,,
+Sengupta et al. (2021),6,546,Australia,NB,theta,0.7448,,
+Sengupta et al. (2021),6,546,Australia,H-P,theta,,,
+Sengupta et al. (2021),6,546,Australia,H-NB,theta,0.3917,,
+Sengupta et al. (2021),6,546,Australia,Po,AIC,699796.343,,
+Sengupta et al. (2021),6,546,Australia,QP,AIC,,,
+Sengupta et al. (2021),6,546,Australia,NB,AIC,132540.283,,
+Sengupta et al. (2021),6,546,Australia,H-P,AIC,487394.400,,
+Sengupta et al. (2021),6,546,Australia,H-NB,AIC,89267.060,,
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Length of Space Description,0.310,0.003,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Length of Space Description,0.310,0.009,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Length of Space Description,0.146,0.015,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Length of Space Description,0.127,0.003,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Length of Space Description,0.392,0.014,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Space Positive Sentiment,-0.043,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Space Positive Sentiment,-0.043,0.008,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Space Positive Sentiment,-0.022,0.013,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Space Positive Sentiment,-0.032,0.002,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Space Positive Sentiment,-0.024,0.018,**
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Space Negative Sentiment,0.038,0.001,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Space Negative Sentiment,0.038,0.005,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Space Negative Sentiment,0.019,0.012,*
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Space Negative Sentiment,0.039,0.002,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Space Negative Sentiment,0.016,0.013,*
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host Is Superhost (Yes),0.511,0.005,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host Is Superhost (Yes),0.511,0.018,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host Is Superhost (Yes),0.567,0.028,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host Is Superhost (Yes),0.632,0.004,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host Is Superhost (Yes),0.649,0.028,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host has Profile Photo (Yes),0.075,0.167,
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host has Profile Photo (Yes),0.075,0.552,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host has Profile Photo (Yes),0.069,0.267,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host has Profile Photo (Yes),0.120,0.108,*
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host has Profile Photo (Yes),0.148,0.589,*
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host Membership,0.294,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host Membership,0.294,0.008,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host Membership,0.250,0.012,*
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host Membership,0.274,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host Membership,0.447,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host Response (within an hour),0.396,0.011,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host Response (within an hour),0.396,0.038,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host Response (within an hour),0.184,0.069,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host Response (within an hour),0.245,0.011,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host Response (within an hour),0.268,0.048,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host Response (within few hours),-0.235,0.015,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host Response (within few hours),-0.235,0.050,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host Response (within few hours),-0.175,0.076,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host Response (within few hours),-0.192,0.012,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host Response (within few hours),-0.275,0.070,**
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host Response (within a day),-0.259,0.016,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host Response (within a day),-0.259,0.054,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host Response (within a day),-0.284,0.079,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host Response (within a day),-0.192,0.013,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host Response (within a day),-0.310,0.075,**
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Host Response (none),-0.311,0.016,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Host Response (none),-0.311,0.051,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Host Response (none),-0.510,0.067,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Host Response (none),-0.423,0.011,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Host Response (none),-0.489,0.066,**
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Total Listings,-0.420,0.008,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Total Listings,-0.420,0.028,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Total Listings,-0.068,0.025,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Total Listings,-0.392,0.004,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Total Listings,-0.120,0.041,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Exact Location (Yes),0.091,0.023,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Exact Location (Yes),0.091,0.077,*
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Exact Location (Yes),0.502,0.044,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Exact Location (Yes),0.083,0.006,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Exact Location (Yes),0.487,0.225,
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Social Neighbourhood,0.080,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Social Neighbourhood,0.080,0.007,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Social Neighbourhood,0.052,0.012,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Social Neighbourhood,0.046,0.002,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Social Neighbourhood,0.076,0.016,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Stars,0.886,0.029,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Stars,0.886,0.096,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Stars,1.587,0.089,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Stars,0.821,0.015,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Stars,1.272,0.191,*
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Price Difference,-0.065,0.006,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Price Difference,-0.065,0.020,**
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Price Difference,-0.031,0.016,**
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Price Difference,-0.265,0.006,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Price Difference,-0.015,0.013,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Accommodation Capacity,-0.136,0.004,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Accommodation Capacity,-0.136,0.012,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Accommodation Capacity,-0.101,0.012,*
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Accommodation Capacity,-0.083,0.002,*
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Accommodation Capacity,-0.227,0.014,*
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Facilities,0.140,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Facilities,0.140,0.028,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Facilities,0.285,0.014,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Facilities,0.214,0.002,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Facilities,0.216,0.015,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Instant Booking (Yes),0.025,0.005,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Instant Booking (Yes),0.025,0.017,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Instant Booking (Yes),0.162,0.023,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Instant Booking (Yes),0.121,0.004,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Instant Booking (Yes),0.015,0.028,*
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Cleanliness (Reviews),0.008,0.025,
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Cleanliness (Reviews),0.008,0.082,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Cleanliness (Reviews),0.244,0.068,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Cleanliness (Reviews),0.323,0.011,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Cleanliness (Reviews),0.216,0.138,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Communication (Reviews),2.204,0.029,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Communication (Reviews),2.204,0.094,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Communication (Reviews),1.050,0.077,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Communication (Reviews),1.439,0.014,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Communication (Reviews),1.487,0.144,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Value for Money (Reviews),-0.937,0.027,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Value for Money (Reviews),-0.937,0.091,***
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Value for Money (Reviews),-0.619,0.076,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Value for Money (Reviews),-0.915,0.012,*
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Value for Money (Reviews),-1.280,0.141,***
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,Intercept,-0.707,0.168,***
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,Intercept,-0.707,0.555,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,Intercept,-1.036,0.287,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,Intercept,-1.965,0.113,***
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,Intercept,-1.118,0.595,*
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,N,81935,,
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,N,81935,,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,N,81935,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,N,81935,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,N,81935,,
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,LL,-122728.267,,
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,LL,,,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,LL,-48748.567,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,LL,-121721.500,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,LL,-45061.650,,
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,theta,,,
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,theta,,,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,theta,0.8951,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,theta,,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,theta,0.3629,,
+Sengupta et al. (2021),7,547,Asia-Pacific,Po,AIC,245502.535,,
+Sengupta et al. (2021),7,547,Asia-Pacific,QP,AIC,,,
+Sengupta et al. (2021),7,547,Asia-Pacific,NB,AIC,97545.134,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-P,AIC,243535.000,,
+Sengupta et al. (2021),7,547,Asia-Pacific,H-NB,AIC,90217.300,,
+Sengupta et al. (2021),8,548,USA,Po,Length of Space Description,0.232,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Length of Space Description,0.232,0.009,***
+Sengupta et al. (2021),8,548,USA,NB,Length of Space Description,0.211,0.007,***
+Sengupta et al. (2021),8,548,USA,H-P,Length of Space Description,0.234,0.001,***
+Sengupta et al. (2021),8,548,USA,H-NB,Length of Space Description,0.259,0.009,***
+Sengupta et al. (2021),8,548,USA,Po,Space Positive Sentiment,-0.020,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Space Positive Sentiment,-0.020,0.008,***
+Sengupta et al. (2021),8,548,USA,NB,Space Positive Sentiment,-0.026,0.007,**
+Sengupta et al. (2021),8,548,USA,H-P,Space Positive Sentiment,-0.018,0.001,**
+Sengupta et al. (2021),8,548,USA,H-NB,Space Positive Sentiment,-0.030,0.008,**
+Sengupta et al. (2021),8,548,USA,Po,Space Negative Sentiment,0.027,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Space Negative Sentiment,0.027,0.006,***
+Sengupta et al. (2021),8,548,USA,NB,Space Negative Sentiment,0.017,0.006,***
+Sengupta et al. (2021),8,548,USA,H-P,Space Negative Sentiment,0.027,0.001,***
+Sengupta et al. (2021),8,548,USA,H-NB,Space Negative Sentiment,0.020,0.008,***
+Sengupta et al. (2021),8,548,USA,Po,Host Is Superhost (Yes),0.505,0.002,***
+Sengupta et al. (2021),8,548,USA,QP,Host Is Superhost (Yes),0.505,0.014,***
+Sengupta et al. (2021),8,548,USA,NB,Host Is Superhost (Yes),0.569,0.016,***
+Sengupta et al. (2021),8,548,USA,H-P,Host Is Superhost (Yes),0.539,0.002,***
+Sengupta et al. (2021),8,548,USA,H-NB,Host Is Superhost (Yes),0.694,0.019,***
+Sengupta et al. (2021),8,548,USA,Po,Host has Profile Photo (Yes),0.404,0.020,***
+Sengupta et al. (2021),8,548,USA,QP,Host has Profile Photo (Yes),0.404,0.121,***
+Sengupta et al. (2021),8,548,USA,NB,Host has Profile Photo (Yes),0.998,0.109,*
+Sengupta et al. (2021),8,548,USA,H-P,Host has Profile Photo (Yes),0.369,0.020,**
+Sengupta et al. (2021),8,548,USA,H-NB,Host has Profile Photo (Yes),1.368,0.154,***
+Sengupta et al. (2021),8,548,USA,Po,Host Membership,0.614,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Host Membership,0.614,0.007,***
+Sengupta et al. (2021),8,548,USA,NB,Host Membership,0.658,0.007,***
+Sengupta et al. (2021),8,548,USA,H-P,Host Membership,0.611,0.001,***
+Sengupta et al. (2021),8,548,USA,H-NB,Host Membership,0.750,0.010,**
+Sengupta et al. (2021),8,548,USA,Po,Host Response (within an hour),0.276,0.006,***
+Sengupta et al. (2021),8,548,USA,QP,Host Response (within an hour),0.276,0.006,***
+Sengupta et al. (2021),8,548,USA,NB,Host Response (within an hour),0.206,0.033,***
+Sengupta et al. (2021),8,548,USA,H-P,Host Response (within an hour),0.287,0.006,***
+Sengupta et al. (2021),8,548,USA,H-NB,Host Response (within an hour),0.253,0.042,***
+Sengupta et al. (2021),8,548,USA,Po,Host Response (within few hours),-0.007,0.006,
+Sengupta et al. (2021),8,548,USA,QP,Host Response (within few hours),-0.007,0.006,
+Sengupta et al. (2021),8,548,USA,NB,Host Response (within few hours),-0.127,0.035,***
+Sengupta et al. (2021),8,548,USA,H-P,Host Response (within few hours),-0.007,0.006,**
+Sengupta et al. (2021),8,548,USA,H-NB,Host Response (within few hours),-0.144,0.045,**
+Sengupta et al. (2021),8,548,USA,Po,Host Response (within a day),-0.058,0.006,***
+Sengupta et al. (2021),8,548,USA,QP,Host Response (within a day),-0.058,0.006,***
+Sengupta et al. (2021),8,548,USA,NB,Host Response (within a day),-0.174,0.037,**
+Sengupta et al. (2021),8,548,USA,H-P,Host Response (within a day),-0.046,0.006,**
+Sengupta et al. (2021),8,548,USA,H-NB,Host Response (within a day),-0.189,0.047,**
+Sengupta et al. (2021),8,548,USA,Po,Host Response (none),-0.718,0.006,***
+Sengupta et al. (2021),8,548,USA,QP,Host Response (none),-0.718,0.035,***
+Sengupta et al. (2021),8,548,USA,NB,Host Response (none),-0.768,0.031,**
+Sengupta et al. (2021),8,548,USA,H-P,Host Response (none),-0.699,0.006,**
+Sengupta et al. (2021),8,548,USA,H-NB,Host Response (none),-0.876,0.040,**
+Sengupta et al. (2021),8,548,USA,Po,Total Listings,-2.472,0.020,***
+Sengupta et al. (2021),8,548,USA,QP,Total Listings,-2.472,0.123,***
+Sengupta et al. (2021),8,548,USA,NB,Total Listings,-1.537,0.050,***
+Sengupta et al. (2021),8,548,USA,H-P,Total Listings,-2.700,0.021,***
+Sengupta et al. (2021),8,548,USA,H-NB,Total Listings,-2.256,0.076,***
+Sengupta et al. (2021),8,548,USA,Po,Exact Location (Yes),0.003,0.002,
+Sengupta et al. (2021),8,548,USA,QP,Exact Location (Yes),0.003,0.012,
+Sengupta et al. (2021),8,548,USA,NB,Exact Location (Yes),0.006,0.623,
+Sengupta et al. (2021),8,548,USA,H-P,Exact Location (Yes),0.003,0.002,
+Sengupta et al. (2021),8,548,USA,H-NB,Exact Location (Yes),0.0192,0.016,
+Sengupta et al. (2021),8,548,USA,Po,Social Neighbourhood,0.035,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Social Neighbourhood,0.035,0.005,***
+Sengupta et al. (2021),8,548,USA,NB,Social Neighbourhood,0.044,0.006,***
+Sengupta et al. (2021),8,548,USA,H-P,Social Neighbourhood,0.035,0.001,**
+Sengupta et al. (2021),8,548,USA,H-NB,Social Neighbourhood,0.076,0.016,***
+Sengupta et al. (2021),8,548,USA,Po,Stars,0.760,0.009,***
+Sengupta et al. (2021),8,548,USA,QP,Stars,0.760,0.057,***
+Sengupta et al. (2021),8,548,USA,NB,Stars,0.338,0.053,***
+Sengupta et al. (2021),8,548,USA,H-P,Stars,0.794,0.009,***
+Sengupta et al. (2021),8,548,USA,H-NB,Stars,0.921,0.096,***
+Sengupta et al. (2021),8,548,USA,Po,Price Difference,0.179,0.003,***
+Sengupta et al. (2021),8,548,USA,QP,Price Difference,0.179,0.020,***
+Sengupta et al. (2021),8,548,USA,NB,Price Difference,0.042,0.008,**
+Sengupta et al. (2021),8,548,USA,H-P,Price Difference,0.184,0.003,***
+Sengupta et al. (2021),8,548,USA,H-NB,Price Difference,0.139,0.009,***
+Sengupta et al. (2021),8,548,USA,Po,Accommodation Capacity,-0.040,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Accommodation Capacity,-0.040,0.006,***
+Sengupta et al. (2021),8,548,USA,NB,Accommodation Capacity,-0.048,0.006,***
+Sengupta et al. (2021),8,548,USA,H-P,Accommodation Capacity,-0.039,0.001,*
+Sengupta et al. (2021),8,548,USA,H-NB,Accommodation Capacity,-0.055,0.008,*
+Sengupta et al. (2021),8,548,USA,Po,Facilities,0.039,0.001,***
+Sengupta et al. (2021),8,548,USA,QP,Facilities,0.039,0.007,***
+Sengupta et al. (2021),8,548,USA,NB,Facilities,0.010,0.006,**
+Sengupta et al. (2021),8,548,USA,H-P,Facilities,0.039,0.001,*
+Sengupta et al. (2021),8,548,USA,H-NB,Facilities,0.008,0.007,***
+Sengupta et al. (2021),8,548,USA,Po,Instant Booking (Yes),0.288,0.002,***
+Sengupta et al. (2021),8,548,USA,QP,Instant Booking (Yes),0.288,0.014,***
+Sengupta et al. (2021),8,548,USA,NB,Instant Booking (Yes),0.345,0.013,***
+Sengupta et al. (2021),8,548,USA,H-P,Instant Booking (Yes),0.276,0.002,***
+Sengupta et al. (2021),8,548,USA,H-NB,Instant Booking (Yes),0.346,0.017,*
+Sengupta et al. (2021),8,548,USA,Po,Cleanliness (Reviews),0.584,0.007,
+Sengupta et al. (2021),8,548,USA,QP,Cleanliness (Reviews),0.584,0.043,
+Sengupta et al. (2021),8,548,USA,NB,Cleanliness (Reviews),0.708,0.035,***
+Sengupta et al. (2021),8,548,USA,H-P,Cleanliness (Reviews),0.536,0.002,***
+Sengupta et al. (2021),8,548,USA,H-NB,Cleanliness (Reviews),0.921,0.057,***
+Sengupta et al. (2021),8,548,USA,Po,Communication (Reviews),1.109,0.007,***
+Sengupta et al. (2021),8,548,USA,QP,Communication (Reviews),1.109,0.057,***
+Sengupta et al. (2021),8,548,USA,NB,Communication (Reviews),1.229,0.041,***
+Sengupta et al. (2021),8,548,USA,H-P,Communication (Reviews),0.577,0.009,***
+Sengupta et al. (2021),8,548,USA,H-NB,Communication (Reviews),1.323,0.144,*
+Sengupta et al. (2021),8,548,USA,Po,Value for Money (Reviews),0.462,0.008,***
+Sengupta et al. (2021),8,548,USA,QP,Value for Money (Reviews),0.462,0.050,***
+Sengupta et al. (2021),8,548,USA,NB,Value for Money (Reviews),0.268,0.040,***
+Sengupta et al. (2021),8,548,USA,H-P,Value for Money (Reviews),0.386,0.008,
+Sengupta et al. (2021),8,548,USA,H-NB,Value for Money (Reviews),0.260,0.072,
+Sengupta et al. (2021),8,548,USA,Po,Intercept,2.275,0.021,***
+Sengupta et al. (2021),8,548,USA,QP,Intercept,2.275,0.127,***
+Sengupta et al. (2021),8,548,USA,NB,Intercept,2.692,0.113,***
+Sengupta et al. (2021),8,548,USA,H-P,Intercept,2.616,0.021,***
+Sengupta et al. (2021),8,548,USA,H-NB,Intercept,2.927,0.159,***
+Sengupta et al. (2021),8,548,USA,Po,N,90378,,
+Sengupta et al. (2021),8,548,USA,QP,N,90378,,
+Sengupta et al. (2021),8,548,USA,NB,N,90378,,
+Sengupta et al. (2021),8,548,USA,H-P,N,90378,,
+Sengupta et al. (2021),8,548,USA,H-NB,N,90378,,
+Sengupta et al. (2021),8,548,USA,Po,LL,-608184.575,,
+Sengupta et al. (2021),8,548,USA,QP,LL,,,
+Sengupta et al. (2021),8,548,USA,NB,LL,-138267.113,,
+Sengupta et al. (2021),8,548,USA,H-P,LL,-600376.300,,
+Sengupta et al. (2021),8,548,USA,H-NB,LL,-133024.000,,
+Sengupta et al. (2021),8,548,USA,Po,theta,,,
+Sengupta et al. (2021),8,548,USA,QP,theta,,,
+Sengupta et al. (2021),8,548,USA,NB,theta,0.8379,,
+Sengupta et al. (2021),8,548,USA,H-P,theta,,,
+Sengupta et al. (2021),8,548,USA,H-NB,theta,0.4606,,
+Sengupta et al. (2021),8,548,USA,Po,AIC,1216415.151,,
+Sengupta et al. (2021),8,548,USA,QP,AIC,,,
+Sengupta et al. (2021),8,548,USA,NB,AIC,276582.226,,
+Sengupta et al. (2021),8,548,USA,H-P,AIC,1200845.000,,
+Sengupta et al. (2021),8,548,USA,H-NB,AIC,266142.100,,

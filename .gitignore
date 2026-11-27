@@ -1,5 +1,9 @@
 # raw Inside Airbnb files and the working files the notebooks create
 data/
+# files the notebooks write when re-run (review text, per-city plots)
+genai/
+figures/edinburgh/
+figures/istanbul/
 .venv/
 __pycache__/
 .ipynb_checkpoints/

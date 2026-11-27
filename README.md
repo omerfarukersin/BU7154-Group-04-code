@@ -19,7 +19,7 @@ Trinity Business School, Trinity College Dublin · Group 04 · December 2026
 
 ---
 
-Booking records are private, so we follow Biswas et al. (2020) and Sengupta et al. (2021) and use the number of guest reviews as a proxy for bookings. We model it with count models for every listing in two cities that neither paper covered, and test whether the published predictors still hold in 2026.
+Booking records are private, so we follow Biswas et al. (2020) and Sengupta et al. (2021) and use the number of guest reviews as a proxy for bookings. We model it with count models for two cities that neither paper covered, with no sampling of listings, and test whether the published predictors still hold in 2026.
 
 <p align="center">
   <img src="figures/report/fig5_model_a_irr.png" alt="Incidence rate ratios of the core predictors for Edinburgh and Istanbul" width="90%">
@@ -40,8 +40,8 @@ Booking records are private, so we follow Biswas et al. (2020) and Sengupta et a
 
 ## Key findings
 
-1. **Two different markets.** One Edinburgh listing in fifteen has never been reviewed. In Istanbul it is more than a third, and a third of all listings ask for exactly 100 nights, the threshold of a 2024 Turkish law.
-2. **The host-side predictors still hold.** Superhost status, years as a host, host size, amenities and price keep their published direction in both cities. Capacity does not.
+1. **Two different markets.** One Edinburgh listing in fifteen has never been reviewed. In Istanbul it is more than a third, and a third of all listings ask for exactly 100 nights, the threshold of a Turkish law in force since 2024.
+2. **The host-side predictors still hold.** Superhost status, years as a host, host size, amenities and price replicate in both cities: the published direction, and statistically significant. Capacity does not replicate.
 3. **In Istanbul, the first review is the hurdle.** The same features go with a first review and with later volume, but Istanbul has far more short-term listings that are still waiting for their first guest review.
 4. **Text adds little, except hidden complaints.** Most text measures add little once description length and the main features are controlled. GenAI coding, checked against two human coders per city (complaint kappa 1.00 and 0.90), finds problems in reviews that the VADER sentiment score calls positive.
 
@@ -71,8 +71,9 @@ BU7154-Group-04-code
 │   ├── Airbnb_Comparison.ipynb    pooled model and replication of the two papers
 │   └── Airbnb_GenAI.ipynb         GenAI text variables, human validation and tests
 ├── scripts/
-│   ├── make_figures.py            draws the report figures from results/
+│   ├── make_figures.py            draws the report figures (from results/ and data/)
 │   └── r_crosscheck_model_a.R     re-estimates the main model in R
+├── docs/benchmarks/               the two papers' published coefficients, for the replication
 ├── results/                       every table the report quotes (CSV and JSON)
 │   ├── edinburgh/  istanbul/  comparison/  genai/  qa/
 ├── figures/report/                the report figures
@@ -96,7 +97,7 @@ pip install -r requirements.txt
 | Edinburgh | 19 Sep 2026 | [listings.csv.gz](https://data.insideairbnb.com/united-kingdom/scotland/edinburgh/2026-09-19/data/listings.csv.gz) · [reviews.csv.gz](https://data.insideairbnb.com/united-kingdom/scotland/edinburgh/2026-09-19/data/reviews.csv.gz) | `1a3faf60…8c3980` · `c4ca4b0a…317532` |
 | Istanbul | 25 Sep 2026 | [listings.csv.gz](https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/data/listings.csv.gz) · [reviews.csv.gz](https://data.insideairbnb.com/turkey/marmara/istanbul/2026-09-25/data/reviews.csv.gz) | `31f2e042…8d21` · `e66d7b1f…efa3` |
 
-**3. Run the notebooks in order.** Open `Airbnb_Edinburgh.ipynb` and run all cells, then do the same for `Airbnb_Istanbul.ipynb`: the Settings cell at the top sets the city and the snapshot date. Then run `Airbnb_Comparison.ipynb`. Each notebook prints the rows going in and out at every step and writes its tables to `results/`.
+**3. Run the notebooks in order.** Open `Airbnb_Edinburgh.ipynb` and run all cells, then do the same for `Airbnb_Istanbul.ipynb`: the Settings cell and the Parameters cell below it set the city and the snapshot date. Then run `Airbnb_Comparison.ipynb`. Each notebook prints the rows going in and out at every step and writes its tables to `results/`.
 
 **4. Draw the figures and run the cross-check**
 
@@ -105,7 +106,7 @@ python scripts/make_figures.py
 Rscript scripts/r_crosscheck_model_a.R
 ```
 
-The GenAI notebook is included with its outputs. Its inputs (the coded samples, the translations and the human-coding sheets) contain review text, so they are not published here.
+The GenAI notebook is included with its outputs. Its inputs (the coded samples, the translations and the human-coding sheets) contain review text, so they are not published here: without them, the Istanbul notebook skips its translation merge and the GenAI notebook cannot be re-run.
 
 ## Method in brief
 
