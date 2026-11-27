@@ -1,0 +1,31 @@
+spec,variable,IRR,p,n
+B frozen (spread + flag),review_scores_communication_z,0.9836623210024664,0.40993261116948876,17571
+B frozen (spread + flag),review_scores_cleanliness_z,1.1069329416663525,7.94316240860657e-06,17571
+B frozen (spread + flag),share_positive_z,1.0533667537125204,1.957757583082692e-05,17571
+B frozen (spread + flag),review_neg_z,0.974627180732681,0.059074770095119106,17571
+B frozen without spread,review_scores_communication_z,1.0882843349518085,2.060384782425835e-05,17571
+B frozen without spread,review_scores_cleanliness_z,1.1186615243046207,5.10683186982424e-06,17571
+B frozen without spread,share_positive_z,1.1569068869700316,6.79252268000613e-22,17571
+B frozen without spread,review_neg_z,0.9548979212770995,0.00046497878539192126,17571
+B_full frozen (all 3 scores),review_scores_rating_z,0.991360002249698,0.7509485327964871,17571
+B_full frozen (all 3 scores),review_scores_communication_z,0.9871731303737837,0.5604604536463548,17571
+B_full frozen (all 3 scores),review_scores_cleanliness_z,1.1120260189885018,8.854182208065772e-05,17571
+B_full frozen (all 3 scores),share_positive_z,1.053677187617572,1.8601857864885974e-05,17571
+B_full frozen (all 3 scores),review_neg_z,0.9744557807504133,0.05686546969818171,17571
+"B revised: exposure, English-reviewed",review_scores_communication_z,1.30999294634371,1.5588136472409031e-09,11596
+"B revised: exposure, English-reviewed",review_scores_cleanliness_z,1.3149410251617817,6.376935895034697e-11,11596
+"B revised: exposure, English-reviewed",share_positive_z,1.0303992764851928,0.0879126827113557,11596
+"B revised: exposure, English-reviewed",review_neg_z,1.014186432293456,0.4769548350660904,11596
+B revised: 3+ reviews,review_scores_communication_z,1.4665855043054397,1.6785388850825468e-11,10617
+B revised: 3+ reviews,review_scores_cleanliness_z,1.3445487797368556,1.3253655537974069e-08,10617
+B revised: 3+ reviews,share_positive_z,1.0172632328417883,0.3418500399910196,10617
+B revised: 3+ reviews,review_neg_z,1.0222996495992291,0.32304318085029815,10617
+B revised: zero-truncated NB,review_scores_communication_z,1.4536478554216448,4.3409893638313223e-13,11596
+B revised: zero-truncated NB,review_scores_cleanliness_z,1.3848664763185832,7.2717664346488225e-12,11596
+B revised: zero-truncated NB,share_positive_z,1.037144838433232,0.05695262351878513,11596
+B revised: zero-truncated NB,review_neg_z,1.0209660849550788,0.3518276471818007,11596
+B_full revised (all 3 scores),review_scores_rating_z,1.42678489322364,3.208911107748944e-10,11596
+B_full revised (all 3 scores),review_scores_communication_z,1.1418527539536893,0.0037971399077418506,11596
+B_full revised (all 3 scores),review_scores_cleanliness_z,1.090385813592946,0.10359228215840566,11596
+B_full revised (all 3 scores),share_positive_z,1.0154709663327244,0.3872320324358811,11596
+B_full revised (all 3 scores),review_neg_z,1.0261469558411127,0.20189165176187807,11596

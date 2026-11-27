@@ -1,0 +1,13 @@
+variable,A short-term (primary),All listings + long_stay (pre-registered),Outcome: reviews in last 12 months,Price vs neighbourhood (signed),Price vs neighbourhood (absolute),Without the 5 largest hosts,Listings with some availability,Complete-case price,Neighbourhood fixed effects,Without superhost,Blank minimum stay included (calendar average)
+Intercept,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+abs_price_vs_area_z,,,,,0.3067,,,,,,
+accommodates_z,0.0514,0.0527,0.6025,0.5603,0.0002,0.0844,0.9743,0.777,0.3019,0.0071,0.0231
+entire_home,0.0,0.0,0.0,0.0,0.025,0.0,0.0,0.0,0.0001,0.0001,0.0005
+host_years_z,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+log_host_listings_z,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+log_price_z,0.0,0.0,0.0,,,0.0,0.0,0.0,0.0,0.0,0.0
+long_stay,,0.0,,,,,,,,,
+n_amenities_z,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+price_missing,0.0,0.0,0.0,0.0,0.0,0.0,0.4567,,0.0,0.0,0.0
+price_vs_area_z,,,,0.0,,,,,,,
+superhost,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0

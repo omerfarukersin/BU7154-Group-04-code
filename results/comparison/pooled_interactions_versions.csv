@@ -1,0 +1,26 @@
+,version,ratio_IRR,p,n,converged
+superhost,"natural units, all listings",0.9102602849675664,0.34513089822700727,33542,True
+host_years,"natural units, all listings",1.0035333070468897,0.7844813868322795,33542,True
+log_host_listings,"natural units, all listings",1.0257446815297977,0.7000681164918958,33542,True
+accommodates,"natural units, all listings",0.9723822139509125,0.15595769716584018,33542,True
+n_amenities,"natural units, all listings",1.0254700860326524,3.874635163515576e-14,33542,True
+entire_home,"natural units, all listings",1.3147492830867757,0.010471011406183318,33542,True
+log_price_c,"natural units, all listings",0.9150904711584718,0.25010894043055143,33542,True
+price_missing,"natural units, all listings",1.714315691000597,7.364246899930693e-07,33542,True
+long_stay,"natural units, all listings",0.7761745017511811,0.4531901205488008,33542,True
+superhost,"natural units, short-term (primary)",0.9718313223353111,0.7768306806758509,23389,True
+host_years,"natural units, short-term (primary)",0.989059003994879,0.45097666719705953,23389,True
+log_host_listings,"natural units, short-term (primary)",0.954162435202331,0.490651195918939,23389,True
+accommodates,"natural units, short-term (primary)",1.0308451252380744,0.14228979966678884,23389,True
+n_amenities,"natural units, short-term (primary)",1.0164528139458051,1.0104183083466785e-05,23389,True
+entire_home,"natural units, short-term (primary)",1.3257865922306271,0.024997787135954044,23389,True
+log_price_c,"natural units, short-term (primary)",0.6311192067699123,2.5490361960022077e-07,23389,True
+price_missing,"natural units, short-term (primary)",1.0348541957489574,0.8656483168718905,23389,True
+superhost,"z-scores, short-term",0.9719321729163647,0.7776168263207741,23389,True
+host_years_z,"z-scores, short-term",0.8078258430505778,6.0708191458697734e-05,23389,True
+log_host_listings_z,"z-scores, short-term",0.9440913276171479,0.49425652620806837,23389,True
+accommodates_z,"z-scores, short-term",1.0648936183432753,0.15155474412854716,23389,True
+n_amenities_z,"z-scores, short-term",1.4117413710454316,5.725247093370833e-10,23389,True
+entire_home,"z-scores, short-term",1.3265422413749077,0.024703238318851396,23389,True
+log_price_z,"z-scores, short-term",0.6298997200087212,9.114957676849034e-14,23389,True
+price_missing,"z-scores, short-term",1.0348363588012008,0.8657257531833978,23389,True

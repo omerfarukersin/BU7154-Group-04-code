@@ -1,0 +1,6 @@
+variable,pos,neg,n_revised_specs
+review_neg_z,0,0,4
+review_scores_cleanliness_z,3,0,4
+review_scores_communication_z,4,0,4
+review_scores_rating_z,1,0,1
+share_positive_z,0,0,4

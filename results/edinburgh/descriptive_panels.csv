@@ -1,0 +1,18 @@
+variable,group,median_reviews,listings
+Superhost,No,16.0,3297
+Superhost,Yes,99.0,3045
+Amenities (quintiles),"(-0.001, 22.0]",12.0,1390
+Amenities (quintiles),"(22.0, 29.0]",48.5,1166
+Amenities (quintiles),"(29.0, 36.0]",52.0,1267
+Amenities (quintiles),"(36.0, 44.0]",58.0,1339
+Amenities (quintiles),"(44.0, 88.0]",91.0,1180
+Nightly price (quintiles),"(20.999, 132.0]",56.0,1053
+Nightly price (quintiles),"(132.0, 190.0]",67.0,1057
+Nightly price (quintiles),"(190.0, 243.7]",55.0,1037
+Nightly price (quintiles),"(243.7, 335.364]",49.0,1049
+Nightly price (quintiles),"(335.364, 12042.29]",34.0,1049
+"Host tenure, years",<1,10.0,1287
+"Host tenure, years",1-3,33.0,908
+"Host tenure, years",3-6,47.0,1118
+"Host tenure, years",6-10,97.0,1895
+"Host tenure, years",10+,120.0,1134

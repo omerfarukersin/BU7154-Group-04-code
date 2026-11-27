@@ -1,0 +1,11 @@
+,OLS_coef,OLS_p,NB_coef,NB_p,same_direction,significant_in
+Intercept,2.9128,0.0,3.8495,0.0,True,both
+superhost,1.0175,0.0,0.633,0.0,True,both
+host_years_z,0.7167,0.0,0.786,0.0,True,both
+log_host_listings_z,-0.3468,0.0,-0.2896,0.0,True,both
+accommodates_z,-0.0726,0.0209,-0.0599,0.0527,True,OLS only
+n_amenities_z,0.3494,0.0,0.2421,0.0,True,both
+entire_home,0.4099,0.0,0.3485,0.0,True,both
+log_price_z,-0.2402,0.0,-0.1904,0.0,True,both
+price_missing,-0.4244,0.0,-0.3986,0.0,True,both
+long_stay,-1.7182,0.0,-1.7552,0.0,True,both

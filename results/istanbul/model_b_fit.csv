@@ -1,0 +1,9 @@
+listings,17571
+hosts,5845
+AIC_nb,134087.54938127755
+AIC_poisson,434737.0673717947
+alpha,0.5753303078246723
+AIC_nb_no_spread,144964.3510811211
+AIC_nb_full,134089.43554793543
+listings_english_reviewed,14962
+high_vif_dropped,review_scores_rating_z

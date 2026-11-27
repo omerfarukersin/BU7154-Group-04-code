@@ -1,0 +1,13 @@
+city,word,reviews_with_word,share_not_a_complaint
+Edinburgh,stop,3095,0.8575
+Edinburgh,drop,573,0.7661
+Edinburgh,block,483,0.4037
+Edinburgh,hesitate,721,0.3634
+Edinburgh,leave,1080,0.2833
+Edinburgh,no,4295,0.2268
+Istanbul,stop,1273,0.729
+Istanbul,drop,322,0.5155
+Istanbul,block,346,0.4017
+Istanbul,hesitate,421,0.4157
+Istanbul,leave,1102,0.2713
+Istanbul,no,5999,0.1685

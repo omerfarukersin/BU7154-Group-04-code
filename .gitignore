@@ -1,0 +1,7 @@
+# raw Inside Airbnb files and the working files the notebooks create
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

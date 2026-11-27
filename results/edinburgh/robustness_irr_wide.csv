@@ -1,0 +1,13 @@
+variable,A short-term (primary),All listings + long_stay (pre-registered),Outcome: reviews in last 12 months,Price vs neighbourhood (signed),Price vs neighbourhood (absolute),Without the 5 largest hosts,Listings with some availability,Complete-case price,Neighbourhood fixed effects,Without superhost,Blank minimum stay included (calendar average)
+Intercept,47.1796,46.9715,12.3646,46.1801,55.2771,47.89,44.6866,41.105,44.78,69.5055,50.5603
+abs_price_vs_area_z,,,,,0.9615,,,,,,
+accommodates_z,0.9415,0.9419,1.0131,0.9816,0.8901,0.9465,0.9989,1.0096,0.9699,0.911,0.9314
+entire_home,1.4087,1.417,1.4043,1.4199,1.1757,1.3735,1.5238,1.7065,1.3068,1.3349,1.3275
+host_years_z,2.1955,2.1946,1.2065,2.1578,2.1871,2.2137,2.2268,2.2241,2.0663,2.283,2.1544
+log_host_listings_z,0.7491,0.7485,0.8795,0.7473,0.7412,0.7315,0.7366,0.751,0.7294,0.7164,0.7542
+log_price_z,0.8318,0.8266,0.7394,,,0.8309,0.7838,0.7558,0.7625,0.8374,0.8522
+long_stay,,0.1729,,,,,,,,,
+n_amenities_z,1.2686,1.2739,1.1971,1.2931,1.2491,1.2604,1.3105,1.3104,1.3088,1.3635,1.2581
+price_missing,0.6706,0.6712,0.5617,0.6859,0.6075,0.6706,0.8515,,0.7039,0.674,0.65
+price_vs_area_z,,,,0.7579,,,,,,,
+superhost,1.883,1.8833,2.0121,1.8813,1.8617,1.861,1.8567,1.8647,1.9459,,1.8486

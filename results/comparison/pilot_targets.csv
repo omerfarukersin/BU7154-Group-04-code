@@ -1,0 +1,11 @@
+city,recommendation,target,listings
+Edinburgh,R1 dormant long-stay stock,long-stay listings with no review in the last 12 months,26
+Edinburgh,R2 first-review programme,short-term listings never reviewed,411
+Edinburgh,R3 communication and superhost track record,short-term listings that are reviewed but not superhost,2888
+Edinburgh,R4 multi-listing operators,short-term listings of hosts with 10+ short-term listings,1161
+Edinburgh,R4 multi-listing operators,of which never reviewed,141
+Istanbul,R1 dormant long-stay stock,long-stay listings with no review in the last 12 months,9772
+Istanbul,R2 first-review programme,short-term listings never reviewed,3742
+Istanbul,R3 communication and superhost track record,short-term listings that are reviewed but not superhost,8223
+Istanbul,R4 multi-listing operators,short-term listings of hosts with 10+ short-term listings,8208
+Istanbul,R4 multi-listing operators,of which never reviewed,1985

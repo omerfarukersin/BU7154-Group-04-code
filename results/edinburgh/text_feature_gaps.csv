@@ -1,0 +1,14 @@
+variable,tier,gap_log1p_reviews
+price_vs_area,H,-0.2176
+desc_pos,H,-0.1841
+no_description,E,-0.1729
+legal_disclosure,E,-0.1424
+desc_lix,H,-0.0945
+promo_rate,H,0.0157
+host_about,E,0.1145
+log_desc_words,H,0.2546
+desc_neg,H,0.2616
+profile_pic,H,0.4572
+identity_verified,H,0.5547
+mentions_host,E,0.8388
+licensed,E,0.9215

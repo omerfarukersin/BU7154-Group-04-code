@@ -1,0 +1,4 @@
+ai_problem,VADER: not positive (compound < 0.05),VADER: positive,Total
+AI: no problem,8,228,236
+AI: problem reported,7,57,64
+Total,15,285,300

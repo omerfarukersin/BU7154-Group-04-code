@@ -1,0 +1,8 @@
+variable,Europe H-NB,Asia-Pacific H-NB,Table 10 Europe,Table 10 Asia-Pacific,Edinburgh IRR,Edinburgh p,Istanbul IRR,Istanbul p,"city interaction (natural, short-term)",interaction p,regional claim possible
+accommodates_z,− sig,− sig,0,1,0.9415250637892941,0.05139018831191219,1.0022852764882417,0.9417538959418432,1.031,0.142,no city difference
+n_amenities_z,+ sig,+ sig,0,1,1.2686257477718041,4.3114028285373755e-15,1.7939142004582984,7.642660353270515e-36,1.016,0.0,Istanbul differs from Edinburgh
+desc_pos_z,− sig,− sig,0,1,0.9029363020725207,1.0743850449856844e-05,0.9347899753546938,0.011992597553947588,,,no interaction test
+profile_pic,+ sig,+ sig,1,0,1.1979990110970695,0.11701360507533629,2.104540407933451,2.0129123896038768e-07,,,no interaction test
+review_scores_cleanliness_z,+ sig,+ sig,1,0,0.9963222435017922,0.9229589846032994,1.090385813592946,0.10359228215840566,,,no interaction test
+price_vs_area (signed),+ sig,− sig,1,0,0.7579300141071923,3.9743207953690705e-19,0.5715486179612768,1.717535046242189e-32,0.853,0.066,no city difference
+price_vs_area (absolute),+ sig,− sig,1,0,0.9615248828231738,0.3067388176481727,0.7418005161197325,2.6226146247932468e-14,0.648,0.001,Istanbul differs from Edinburgh
