@@ -59,7 +59,7 @@ Booking records are private, so we follow Biswas et al. (2020) and Sengupta et a
 | Entire home (yes = 1) | 1.41 | 1.87 |
 | Nightly price, log (per SD) | 0.83 | 0.52 |
 
-<sub>Incidence rate ratios from a Negative Binomial model on short-term listings (minimum stay under 30 nights: 6,275 listings in Edinburgh, 17,114 in Istanbul). Above 1 = more reviews. n.s. = not significant at the 5% level. Full tables: <code>results/&lt;city&gt;/model_a_st_irr.csv</code>.</sub>
+<sub>Incidence rate ratios from a Negative Binomial model on short-term listings (minimum stay under 30 nights: 6,275 listings in Edinburgh, 17,114 in Istanbul). Above 1 = more reviews. n.s. = not significant at the 5% level. Full tables: <a href="SUPPLEMENTARY.md">SUPPLEMENTARY.md</a> and <code>results/&lt;city&gt;/model_a_st_irr.csv</code>.</sub>
 
 ## Repository
 
@@ -77,6 +77,8 @@ BU7154-Group-04-code
 ├── results/                       every table the report quotes (CSV and JSON)
 │   ├── edinburgh/  istanbul/  comparison/  genai/  qa/
 ├── figures/report/                the report figures
+├── figures/supplementary/         the first-look charts shown in SUPPLEMENTARY.md
+├── SUPPLEMENTARY.md               the report's supplementary tables and figures (full model tables, checks)
 └── requirements.txt               pinned Python packages
 ```
 
