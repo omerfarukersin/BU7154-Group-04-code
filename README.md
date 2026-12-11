@@ -4,7 +4,7 @@
 
 ### Evidence from Edinburgh and Istanbul
 
-BU7154 Foundations of Business Analytics · MSc Business Analytics<br>
+BU7154 Foundations of Business Analytics · MSc Business Analytics and AI for Management<br>
 Trinity Business School, Trinity College Dublin · Group 04 · December 2026
 
 <br>
